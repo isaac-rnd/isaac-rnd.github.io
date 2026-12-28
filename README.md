@@ -1,6 +1,6 @@
 # Isaac A
 
-[Portfolio](https://rndisaac.com/) · [Public résumé](https://rndisaac.com/Isaac-A-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rndisaac/)
+[Portfolio](https://isaac-rnd.github.io/) · [Public résumé](https://isaac-rnd.github.io/Isaac-A-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rndisaac/)
 
 I build tools for AI coding agents and work on roadworks detection for Mercedes-Benz at msg global solutions.
 

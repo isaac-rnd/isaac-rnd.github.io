@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const pages = ['index.html', ...readdirSync(join(root,'work')).filter(f => f.endsWith('.html')).map(f => 'work/' + f)];
 const read = path => readFileSync(resolve(root, path), 'utf8');
-const site = 'https://rndisaac.com/';
+const site = 'https://isaac-rnd.github.io/';
 const map = read('sitemap.xml');
 let links = 0;
 for (const page of pages) {
