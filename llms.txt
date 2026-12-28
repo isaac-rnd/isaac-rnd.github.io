@@ -1,0 +1,24 @@
+# Isaac A
+
+> Applied AI and data engineer in Bengaluru, India. Engineering Consultant at msg global solutions. Previously an R&D intern on webMethods at Software AG.
+
+## Profile
+
+- [Portfolio](https://rndisaac.com/): Experience, technical skills and credentials.
+- [Résumé](https://rndisaac.com/Isaac-A-Resume.pdf): Public one-page résumé.
+- [GitHub](https://github.com/isaac-rnd): Public projects and source code.
+- [LinkedIn](https://www.linkedin.com/in/rndisaac/): Professional profile.
+
+## Engineering work
+
+- [AI agent registry](https://rndisaac.com/work/agent-registry.html): Reusable instructions, skills and MCP configurations. A demo of testing an invoice rounding fix.
+- [Roadworks detection](https://rndisaac.com/work/roadworks.html): Mercedes-Benz driver assistance systems, Flink streaming, geospatial validation and a 70% reduction in Spark pipeline runtime.
+
+## Independent projects
+
+- [Predictive maintenance](https://rndisaac.com/work/predictive-maintenance.html): Python, Kafka, machine learning and report generation with Cohere.
+- [Standing Rule](https://rndisaac.com/work/standing-rule.html): A Python tool and synthetic coding agent evaluation.
+
+## Contact
+
+- [Email Isaac](mailto:isaacinfrastructure@gmail.com)

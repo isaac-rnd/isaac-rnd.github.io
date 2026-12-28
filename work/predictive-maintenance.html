@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From an engine reading to a report — Isaac A</title>
+  <meta name="description" content="A Python prototype combining Kafka, scikit-learn and Cohere to help a reader interpret a flagged engine reading.">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="author" content="Isaac A">
+  <link rel="canonical" href="https://rndisaac.com/work/predictive-maintenance.html">
+  <meta property="og:title" content="From an engine reading to a report — Isaac A">
+  <meta property="og:description" content="A Python prototype combining Kafka, scikit-learn and Cohere to help a reader interpret a flagged engine reading.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://rndisaac.com/work/predictive-maintenance.html">
+  <meta property="og:image" content="https://rndisaac.com/assets/share.jpg">
+  <meta property="og:image:alt" content="Isaac A, Applied AI and Data Engineer, Bengaluru, India">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../src/style.css">
+  <script defer src="../src/ui.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "From an engine reading to a report",
+  "url": "https://rndisaac.com/work/predictive-maintenance.html",
+  "image": "https://rndisaac.com/assets/share.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rndisaac.com/#isaac",
+    "name": "Isaac A",
+    "url": "https://rndisaac.com/"
+  },
+  "description": "A Python prototype combining Kafka, scikit-learn and Cohere to help a reader interpret a flagged engine reading."
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="Isaac A, home"><img src="../assets/mark.svg" width="40" height="30" alt="">Isaac A</a>
+    <div class="header-actions">
+      <a class="social" href="https://github.com/isaac-rnd" aria-label="GitHub"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path stroke="none" fill="currentColor" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.56.1.78-.25.78-.55v-2.1c-3.22.71-3.9-1.34-3.9-1.34-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.56-.29-5.26-1.29-5.26-5.72 0-1.27.46-2.3 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .97-.31 3.18 1.2a11 11 0 0 1 5.78 0c2.2-1.51 3.17-1.2 3.17-1.2.64 1.6.25 2.79.12 3.08a4.5 4.5 0 0 1 1.19 3.12c0 4.44-2.7 5.42-5.28 5.71.42.36.79 1.07.79 2.15v3.11c0 .31.21.66.79.55A11.55 11.55 0 0 0 12 .7Z"/></svg></a>
+      <a class="social" href="https://www.linkedin.com/in/rndisaac/" aria-label="LinkedIn"><svg aria-hidden="true" class="icon linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.2 8.3v10.3h3.2V9.3zm1.6-5.1a1.86 1.86 0 1 0 0 3.72 1.86 1.86 0 1 0 0-3.72ZM9.6 9.3v10.3h3.2v-5.1c0-1.32.27-2.73 1.98-2.73 1.7 0 1.75 1.6 1.75 2.82v5.01h3.2v-5.65c0-2.77-.58-4.9-3.82-4.9a3.39 3.39 0 0 0-3.07 1.7h-.05V9.3Z"/></svg></a>
+      <a class="contact-link" href="../#contact">Get in touch <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <button id="menu" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false" hidden><span></span><span></span></button>
+    </div>
+    <nav aria-label="Main" id="nav">
+      <a href="../#work">Work</a>
+      <a href="../#experience">Experience</a>
+      <a href="../#skills">Skills</a>
+      <a href="../#about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="case wrap">
+  <a class="return" href="../#work"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M21 12H3m7-7-7 7 7 7"/></svg> All work</a>
+  <article>
+    <div class="case-banner">
+      <div><p class="caption">Machine learning <span>/</span> Prototype</p>
+        <h1>From an engine reading to a report<span class="accent">.</span></h1>
+        <ul class="tags"><li>Python</li><li>Kafka</li><li>scikit-learn</li><li>Cohere</li></ul>
+      </div>
+      <img src="../assets/predictive-maintenance.svg" width="640" height="264" alt="An illustrative instrument cluster showing the engine speed and sensor signals.">
+    </div>
+    <div class="reading">
+      <section><h2>Two different jobs</h2><p>I wanted a dashboard that could answer two questions. Does this engine reading look unusual? What data led to that warning? I used a classifier for the first job and a language model to draft a report for the second.</p></section><section><h2>From Kafka to Python</h2><p>A Python consumer reads engine speed, pressure and temperature measurements from Kafka. The notebook derives another feature by subtracting oil temperature from coolant temperature. I used scikit-learn to train a random forest classifier and exposed the readings and prediction through Streamlit.</p><figure class="example"><figcaption>First three records in the public test file</figcaption>
+        <table><thead><tr><th scope="col">RPM</th><th scope="col">Oil (°C)</th><th scope="col">Coolant (°C)</th><th scope="col">Δ (°C)</th></tr></thead>
+        <tbody><tr><td>700</td><td>84.14</td><td>81.63</td><td>−2.51</td></tr><tr><td>876</td><td>77.64</td><td>82.45</td><td>+4.81</td></tr><tr><td>520</td><td>77.75</td><td>79.65</td><td>+1.89</td></tr></tbody></table>
+        <p>Δ = coolant temperature minus oil temperature, calculated before rounding. These are example inputs.</p></figure></section><section><h2>What goes into the report</h2><p>For flagged readings, the prototype passes the measurements, predicted class and model score to Cohere. A reader can compare the resulting draft with the actual measurements. The language model has no role in assigning the original class.</p></section><section><h2>Where the evidence stops</h2><p>The dataset labels engine condition at the time of each reading. It does not tell me when a part will fail. To test early warning performance, I would need timestamped failures, a holdout split by machine and a comparison of missed faults against false alarms.</p></section>
+      <div class="sources"><a class="link" href="https://github.com/isaac-rnd/predictive-maintenance-system">Source on GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd/predictive-maintenance-system/blob/main/data_preprocessing.ipynb">Training notebook <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd/predictive-maintenance-system/blob/main/test_engine_data.csv">Sample readings <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+      <a class="next-case" href="standing-rule.html"><span>Next project</span><strong>Standing Rule <svg aria-hidden="true" class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></strong></a>
+    </div>
+  </article>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <div><p class="eyebrow"><span></span>Contact</p>
+        <h2>Let’s talk<span class="accent">.</span></h2>
+        <div class="email-line">
+          <a href="mailto:isaacinfrastructure@gmail.com" id="email">isaacinfrastructure@gmail.com</a>
+          <button id="copy" aria-label="Copy email address" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+          <span aria-live="polite" id="feedback"></span>
+        </div>
+      </div>
+      <div class="foot-links"><a class="link" href="https://www.linkedin.com/in/rndisaac/">LinkedIn <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd">GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://www.youtube.com/@isaacyoutube">YouTube <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn secondary" href="../Isaac-A-Resume.pdf" download aria-label="Download résumé as PDF"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg> Résumé</a></div>
+    </div>
+    <div class="base"><span>© Isaac A</span><span>Bengaluru, India</span><a class="to-top" href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div>
+  </div>
+</footer>
+</body>
+</html>

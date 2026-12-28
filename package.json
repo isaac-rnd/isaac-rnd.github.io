@@ -1,12 +1,13 @@
 {
   "name": "rnd-isaac-portfolio",
   "version": "1.0.0",
-  "description": "Isaac A — R&D Engineer portfolio",
+  "description": "Isaac A — Applied AI and Data Engineering portfolio",
   "private": true,
   "scripts": {
     "dev": "serve . -l 3000",
     "start": "serve . -l 3000",
-    "preview": "serve . -l 4000"
+    "preview": "serve . -l 4000",
+    "test": "node --check src/ui.js && node src/check.mjs"
   },
   "devDependencies": {
     "serve": "^14.2.3"

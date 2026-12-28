@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finding the edges of a work zone — Isaac A</title>
+  <meta name="description" content="Production data engineering for Mercedes-Benz driver assistance systems, from a 70% Spark runtime cut to reliable Flink validation.">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="author" content="Isaac A">
+  <link rel="canonical" href="https://rndisaac.com/work/roadworks.html">
+  <meta property="og:title" content="Finding the edges of a work zone — Isaac A">
+  <meta property="og:description" content="Production data engineering for Mercedes-Benz driver assistance systems, from a 70% Spark runtime cut to reliable Flink validation.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://rndisaac.com/work/roadworks.html">
+  <meta property="og:image" content="https://rndisaac.com/assets/share.jpg">
+  <meta property="og:image:alt" content="Isaac A, Applied AI and Data Engineer, Bengaluru, India">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../src/style.css">
+  <script defer src="../src/ui.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Finding the edges of a work zone",
+  "url": "https://rndisaac.com/work/roadworks.html",
+  "image": "https://rndisaac.com/assets/share.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rndisaac.com/#isaac",
+    "name": "Isaac A",
+    "url": "https://rndisaac.com/"
+  },
+  "description": "Production data engineering for Mercedes-Benz driver assistance systems, from a 70% Spark runtime cut to reliable Flink validation."
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="Isaac A, home"><img src="../assets/mark.svg" width="40" height="30" alt="">Isaac A</a>
+    <div class="header-actions">
+      <a class="social" href="https://github.com/isaac-rnd" aria-label="GitHub"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path stroke="none" fill="currentColor" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.56.1.78-.25.78-.55v-2.1c-3.22.71-3.9-1.34-3.9-1.34-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.56-.29-5.26-1.29-5.26-5.72 0-1.27.46-2.3 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .97-.31 3.18 1.2a11 11 0 0 1 5.78 0c2.2-1.51 3.17-1.2 3.17-1.2.64 1.6.25 2.79.12 3.08a4.5 4.5 0 0 1 1.19 3.12c0 4.44-2.7 5.42-5.28 5.71.42.36.79 1.07.79 2.15v3.11c0 .31.21.66.79.55A11.55 11.55 0 0 0 12 .7Z"/></svg></a>
+      <a class="social" href="https://www.linkedin.com/in/rndisaac/" aria-label="LinkedIn"><svg aria-hidden="true" class="icon linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.2 8.3v10.3h3.2V9.3zm1.6-5.1a1.86 1.86 0 1 0 0 3.72 1.86 1.86 0 1 0 0-3.72ZM9.6 9.3v10.3h3.2v-5.1c0-1.32.27-2.73 1.98-2.73 1.7 0 1.75 1.6 1.75 2.82v5.01h3.2v-5.65c0-2.77-.58-4.9-3.82-4.9a3.39 3.39 0 0 0-3.07 1.7h-.05V9.3Z"/></svg></a>
+      <a class="contact-link" href="../#contact">Get in touch <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <button id="menu" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false" hidden><span></span><span></span></button>
+    </div>
+    <nav aria-label="Main" id="nav">
+      <a href="../#work">Work</a>
+      <a href="../#experience">Experience</a>
+      <a href="../#skills">Skills</a>
+      <a href="../#about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="case wrap">
+  <a class="return" href="../#work"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M21 12H3m7-7-7 7 7 7"/></svg> All work</a>
+  <article>
+    <div class="case-banner">
+      <div><p class="caption">Data engineering <span>/</span> Mercedes-Benz via msg</p>
+        <h1>Finding the edges of a work zone<span class="accent">.</span></h1>
+        <ul class="tags"><li>Apache Flink</li><li>Spark</li><li>Databricks</li><li>Kubernetes</li></ul>
+      </div>
+      <img src="../assets/roadworks.svg" width="640" height="264" alt="Illustrative road map with a highlighted work zone between two markers.">
+    </div>
+    <div class="reading">
+      <section><h2>Which reports belong together?</h2><p>A vehicle sees a temporary sign. Another reports a barrier further along the road. Their positions alone can be misleading if the observations lie on opposite carriageways. At msg, I work on roadworks detection for Mercedes-Benz advanced driver assistance systems (ADAS). We use Apache Flink for streaming and Spark for batch processing.</p></section><section><h2>A costly shuffle</h2><p>A Spark job on Databricks grouped sensor data before matching observations to road segments. The shuffle moved large volumes between workers and repeatedly caused fetch failures and memory errors. I moved spatial matching into the map step, so workers could do that work within their partitions. The job ran in 30% of its previous time.</p><figure class="example"><figcaption>Spark runtime relative to the original job</figcaption>
+        <div class="compare"><span>Before</span><span class="rail"><i></i></span><b>100%</b></div>
+        <div class="compare"><span>After</span><span class="rail"><i style="width:30%"></i></span><b>30%</b></div>
+        <p>70% less time for the same workload after changing spatial matching.</p></figure></section><section><h2>Following the direction of travel</h2><p>Vehicle samples can skip a short link between two roads. I corrected route reconstruction to keep those intermediate links and preserve the start and end positions. I also separated a road’s reference direction from the order of its stored coordinates. That matters when the same road can be driven in either direction.</p></section><section><h2>Did the detector miss it?</h2><p>A Flink job could finish while its last result was still on the way. Cleanup could then remove the job before delivery completed. I added a grace period, checks for missing or duplicate submissions and regression tests. Engineers can now distinguish a missing result from a detector that found no roadworks.</p></section><section><h2>Making the decision inspectable</h2><p>I built a map that lets engineers trace each detection back to the signs and barriers behind it. My separate, public scenario simulator illustrates how scripted traffic can be replayed from the same starting conditions. It uses synthetic scenes.</p></section>
+      <div class="sources"><a class="link" href="https://github.com/isaac-rnd/ADAS-scenario-generator">View my independent ADAS simulator on GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+      <a class="next-case" href="predictive-maintenance.html"><span>Next project</span><strong>Predictive maintenance <svg aria-hidden="true" class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></strong></a>
+    </div>
+  </article>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <div><p class="eyebrow"><span></span>Contact</p>
+        <h2>Let’s talk<span class="accent">.</span></h2>
+        <div class="email-line">
+          <a href="mailto:isaacinfrastructure@gmail.com" id="email">isaacinfrastructure@gmail.com</a>
+          <button id="copy" aria-label="Copy email address" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+          <span aria-live="polite" id="feedback"></span>
+        </div>
+      </div>
+      <div class="foot-links"><a class="link" href="https://www.linkedin.com/in/rndisaac/">LinkedIn <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd">GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://www.youtube.com/@isaacyoutube">YouTube <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn secondary" href="../Isaac-A-Resume.pdf" download aria-label="Download résumé as PDF"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg> Résumé</a></div>
+    </div>
+    <div class="base"><span>© Isaac A</span><span>Bengaluru, India</span><a class="to-top" href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div>
+  </div>
+</footer>
+</body>
+</html>
