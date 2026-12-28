@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How many potholes are in this image? — Isaac A</title>
+  <meta name="description" content="Compare a road photo with the predictions from our pothole detector. Explore the computer vision pipeline, source code and our 2023 paper.">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="author" content="Isaac A">
+  <link rel="canonical" href="https://rndisaac.com/work/pothole-detection.html">
+  <meta property="og:title" content="How many potholes are in this image? — Isaac A">
+  <meta property="og:description" content="Compare a road photo with the predictions from our pothole detector. Explore the computer vision pipeline, source code and our 2023 paper.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://rndisaac.com/work/pothole-detection.html">
+  <meta property="og:image" content="https://rndisaac.com/assets/share.jpg?v=2">
+  <meta property="og:image:alt" content="Isaac A, Applied AI and Data Engineer, Bengaluru, India">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../src/style.css?v=2">
+  <script defer src="../src/ui.js?v=2"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How many potholes are in this image?",
+  "url": "https://rndisaac.com/work/pothole-detection.html",
+  "image": "https://rndisaac.com/assets/share.jpg?v=2",
+  "author": {
+    "@type": "Person",
+    "@id": "https://rndisaac.com/#isaac",
+    "name": "Isaac A",
+    "url": "https://rndisaac.com/"
+  },
+  "description": "Compare a road photo with the predictions from our pothole detector. Explore the computer vision pipeline, source code and our 2023 paper.",
+  "citation": {
+    "@type": "ScholarlyArticle",
+    "name": "Pothole Detecting, Locating & Alert System Using Machine Learning",
+    "url": "https://tijer.org/tijer/viewpaperforall.php?paper=TIJERA001034",
+    "datePublished": "2023-07",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "TIJER – International Research Journal"
+    },
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Isaac A"
+      },
+      {
+        "@type": "Person",
+        "name": "Sanjay R Patil"
+      },
+      {
+        "@type": "Person",
+        "name": "Chethan Kumara B.P"
+      },
+      {
+        "@type": "Person",
+        "name": "Anupama T.A"
+      }
+    ]
+  },
+  "isBasedOn": "https://github.com/isaac-rnd/Pothole-Detecting-Locating-and-Alert-System-Using-Machine-Learning"
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../" aria-label="Isaac A, home"><img src="../assets/mark.svg" width="40" height="30" alt="">Isaac A</a>
+    <div class="header-actions">
+      <a class="social" href="https://github.com/isaac-rnd" aria-label="GitHub"><svg aria-hidden="true" class="icon github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path stroke="none" fill="currentColor" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.56.1.78-.25.78-.55v-2.1c-3.22.71-3.9-1.34-3.9-1.34-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.74-1.55-2.56-.29-5.26-1.29-5.26-5.72 0-1.27.46-2.3 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .97-.31 3.18 1.2a11 11 0 0 1 5.78 0c2.2-1.51 3.17-1.2 3.17-1.2.64 1.6.25 2.79.12 3.08a4.5 4.5 0 0 1 1.19 3.12c0 4.44-2.7 5.42-5.28 5.71.42.36.79 1.07.79 2.15v3.11c0 .31.21.66.79.55A11.55 11.55 0 0 0 12 .7Z"/></svg></a>
+      <a class="social" href="https://www.linkedin.com/in/rndisaac/" aria-label="LinkedIn"><svg aria-hidden="true" class="icon linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm1.2 8.3v10.3h3.2V9.3zm1.6-5.1a1.86 1.86 0 1 0 0 3.72 1.86 1.86 0 1 0 0-3.72ZM9.6 9.3v10.3h3.2v-5.1c0-1.32.27-2.73 1.98-2.73 1.7 0 1.75 1.6 1.75 2.82v5.01h3.2v-5.65c0-2.77-.58-4.9-3.82-4.9a3.39 3.39 0 0 0-3.07 1.7h-.05V9.3Z"/></svg></a>
+      <a class="contact-link" href="../#contact">Get in touch <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <button id="menu" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false" hidden><span></span><span></span></button>
+    </div>
+    <nav aria-label="Main" id="nav">
+      <a href="../#work">Work</a>
+      <a href="../#experience">Experience</a>
+      <a href="../#skills">Skills</a>
+      <a href="../#about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="case wrap">
+  <a class="return" href="../#work"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M21 12H3m7-7-7 7 7 7"/></svg> All work</a>
+  <article>
+    <div class="case-banner">
+      <div><p class="caption">Computer vision <span>/</span> Published research</p>
+        <h1>How many potholes are in this image<span class="accent">?</span></h1>
+        <ul class="tags"><li>Python</li><li>OpenCV</li><li>TensorFlow</li><li>Streamlit</li></ul>
+        <div class="paper-link"><a class="link" href="https://tijer.org/tijer/viewpaperforall.php?paper=TIJERA001034">Read the publication <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd/Pothole-Detecting-Locating-and-Alert-System-Using-Machine-Learning">View source <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+      </div>
+      <figure class="image-demo">
+        <div class="wipe">
+          <img src="../assets/road-input.jpg" width="612" height="408" alt="A cluster of water-filled potholes on a wet road.">
+          <img class="detected" src="../assets/road-detections.jpg" width="612" height="408" alt="A pothole scored at 74% lies inside a group scored at 93%.">
+          <div class="divider" aria-hidden="true"><span><svg width="24" height="20" viewBox="0 0 24 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 5-5 5 5 5m8-10 5 5-5 5"/></svg></span></div>
+          <input type="range" id="reveal" min="0" max="100" value="67" aria-label="Reveal model output" aria-describedby="demo-guide" hidden>
+        </div>
+        <figcaption id="demo-guide" hidden>Drag the divider or use the arrow keys to compare the original photo with the model output.</figcaption>
+      </figure>
+    </div>
+    <div class="reading">
+      <section><h2>One road, overlapping boxes</h2><p>In the sample above, the detector gives the foreground pothole a score of 74%. A larger box includes the same pothole in a group scored at 93%. Adding up the boxes would count some damage twice. Those percentages describe individual predictions on this image.</p></section><section><h2>From road footage to a detector</h2><p>At Akshaya Institute of Technology, my teammates and I worked with publicly available road images and footage from India. We labelled damaged areas by hand and used rotations, flips and changes in scale to expand the training set. Our paper describes how we trained and evaluated a YOLO detector.</p></section><section><h2>What the public demo runs</h2><p>The Python demo uses OpenCV to read each frame and a frozen TensorFlow model to predict boxes, classes and scores. It draws the results on an image or video. In Streamlit, a reviewer can compare the output with the input and add the road type, approximate size and position of the damage.</p></section><section><h2>Where is the pothole?</h2><p>The demo estimates the uploader’s location from their IP address. That can put a report in the right city while putting the pothole on the wrong road. For a field version, I would pair each frame with a timestamped GPS reading, then group repeated observations of the same defect before sending an alert.</p></section><section><h2>Published research</h2><p>I co-authored <a class="link" href="https://tijer.org/tijer/viewpaperforall.php?paper=TIJERA001034">Pothole Detecting, Locating &amp; Alert System Using Machine Learning</a> with Sanjay R Patil, Chethan Kumara B.P and Dr Anupama T.A. TIJER published the paper in July 2023, volume 10, issue 7, pages 187–191.</p></section>
+      <div class="sources"><a class="link" href="https://tijer.org/tijer/papers/TIJERA001034.pdf">Read the paper (PDF) <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd/Pothole-Detecting-Locating-and-Alert-System-Using-Machine-Learning/blob/main/pothole_detection.py">Inference code <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd/Pothole-Detecting-Locating-and-Alert-System-Using-Machine-Learning/blob/main/webapp.py">Streamlit app <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd/Pothole-Detecting-Locating-and-Alert-System-Using-Machine-Learning">Project on GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+      <a class="next-case" href="predictive-maintenance.html"><span>Next project</span><strong>Predictive maintenance <svg aria-hidden="true" class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></strong></a>
+    </div>
+  </article>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <div><p class="eyebrow"><span></span>Contact</p>
+        <h2>Let’s talk<span class="accent">.</span></h2>
+        <div class="email-line">
+          <a href="mailto:isaacinfrastructure@gmail.com" id="email">isaacinfrastructure@gmail.com</a>
+          <button id="copy" aria-label="Copy email address" hidden><svg aria-hidden="true" class="icon copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg></button>
+          <span aria-live="polite" id="feedback"></span>
+        </div>
+      </div>
+      <div class="foot-links"><a class="link" href="https://www.linkedin.com/in/rndisaac/">LinkedIn <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd">GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://www.youtube.com/@isaacyoutube">YouTube <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn secondary" href="../Isaac-A-Resume.pdf?v=2" download aria-label="Download résumé as PDF"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg> Résumé</a></div>
+    </div>
+    <div class="base"><span>© Isaac A</span><span>Bengaluru, India</span><a class="to-top" href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div>
+  </div>
+</footer>
+</body>
+</html>

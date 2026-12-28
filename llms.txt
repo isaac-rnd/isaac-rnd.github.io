@@ -4,20 +4,28 @@
 
 ## Profile
 
-- [Portfolio](https://isaac-rnd.github.io/): Experience, technical skills and credentials.
-- [Résumé](https://isaac-rnd.github.io/Isaac-A-Resume.pdf): Public one-page résumé.
+- [Portfolio](https://rndisaac.com/): Experience, technical skills and credentials.
+- [Résumé](https://rndisaac.com/Isaac-A-Resume.pdf): Public one-page résumé.
 - [GitHub](https://github.com/isaac-rnd): Public projects and source code.
 - [LinkedIn](https://www.linkedin.com/in/rndisaac/): Professional profile.
 
 ## Engineering work
 
-- [AI agent registry](https://isaac-rnd.github.io/work/agent-registry.html): Reusable instructions, skills and MCP configurations. A demo of testing an invoice rounding fix.
-- [Roadworks detection](https://isaac-rnd.github.io/work/roadworks.html): Mercedes-Benz driver assistance systems, Flink streaming, geospatial validation and a 70% reduction in Spark pipeline runtime.
+- [AI agent registry](https://rndisaac.com/work/agent-registry.html): Reusable instructions, skills and MCP configurations. A demo of testing an invoice rounding fix.
+- [Roadworks detection](https://rndisaac.com/work/roadworks.html): Driver assistance systems for a leading German automotive OEM, Flink streaming, geospatial validation and a 70% reduction in Spark pipeline runtime.
+
+## Published research
+
+- [Pothole detection](https://rndisaac.com/work/pothole-detection.html) compares a road photo with TensorFlow detector output and explains how the team used OpenCV and Streamlit. [Co-authored paper in TIJER, July 2023](https://tijer.org/tijer/viewpaperforall.php?paper=TIJERA001034).
 
 ## Independent projects
 
-- [Predictive maintenance](https://isaac-rnd.github.io/work/predictive-maintenance.html): Python, Kafka, machine learning and report generation with Cohere.
-- [Standing Rule](https://isaac-rnd.github.io/work/standing-rule.html): A Python tool and synthetic coding agent evaluation.
+- [Predictive maintenance](https://rndisaac.com/work/predictive-maintenance.html): Python, Kafka, machine learning and report generation with Cohere.
+- [Standing Rule](https://rndisaac.com/work/standing-rule.html): A Python tool and synthetic coding agent evaluation.
+
+## Recognition
+
+- msg global solutions awarded Isaac the Spot Award in 2024, the Budding Star Award in 2025 and the Shining Star Award in 2026.
 
 ## Contact
 

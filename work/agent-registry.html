@@ -7,32 +7,32 @@
   <meta name="description" content="How a coding agent used a rounding rule to fix an invoice and its test in a demo of reusable skills.">
   <meta name="theme-color" content="#090a0b">
   <meta name="author" content="Isaac A">
-  <link rel="canonical" href="https://isaac-rnd.github.io/work/agent-registry.html">
+  <link rel="canonical" href="https://rndisaac.com/work/agent-registry.html">
   <meta property="og:title" content="When the test was wrong, too — Isaac A">
   <meta property="og:description" content="How a coding agent used a rounding rule to fix an invoice and its test in a demo of reusable skills.">
   <meta property="og:type" content="article">
-  <meta property="og:url" content="https://isaac-rnd.github.io/work/agent-registry.html">
-  <meta property="og:image" content="https://isaac-rnd.github.io/assets/share.jpg">
+  <meta property="og:url" content="https://rndisaac.com/work/agent-registry.html">
+  <meta property="og:image" content="https://rndisaac.com/assets/share.jpg?v=2">
   <meta property="og:image:alt" content="Isaac A, Applied AI and Data Engineer, Bengaluru, India">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="../src/style.css">
-  <script defer src="../src/ui.js"></script>
+  <link rel="stylesheet" href="../src/style.css?v=2">
+  <script defer src="../src/ui.js?v=2"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "When the test was wrong, too",
-  "url": "https://isaac-rnd.github.io/work/agent-registry.html",
-  "image": "https://isaac-rnd.github.io/assets/share.jpg",
+  "url": "https://rndisaac.com/work/agent-registry.html",
+  "image": "https://rndisaac.com/assets/share.jpg?v=2",
   "author": {
     "@type": "Person",
-    "@id": "https://isaac-rnd.github.io/#isaac",
+    "@id": "https://rndisaac.com/#isaac",
     "name": "Isaac A",
-    "url": "https://isaac-rnd.github.io/"
+    "url": "https://rndisaac.com/"
   },
   "description": "How a coding agent used a rounding rule to fix an invoice and its test in a demo of reusable skills."
 }
@@ -64,8 +64,9 @@
       <div><p class="caption">Applied AI <span>/</span> msg</p>
         <h1>When the test was wrong, too<span class="accent">.</span></h1>
         <ul class="tags"><li>AI agents</li><li>MCP</li><li>Git</li><li>CI</li></ul>
+        
       </div>
-      <img src="../assets/agent-registry.svg" width="640" height="264" alt="Instructions, skills and tool configurations connect to a shared registry and multiple agents.">
+      <img src="../assets/agent-registry.svg" alt="Instructions, skills and tool configurations connect to a shared registry and multiple agents." width="640" height="264">
     </div>
     <div class="reading">
       <section><h2>The problem</h2><p>A useful review workflow often starts on one engineer’s machine. Copy it into three repositories and you have three versions to maintain. I built a Git-based registry at msg so engineers could share agent instructions, reusable skills and Model Context Protocol (MCP) configurations.</p></section><section><h2>How engineers use it</h2><p>The registry keeps versioned definitions in Git and validates them in continuous integration. An engineer can reuse a skill for a task such as reviewing a change, while the project supplies its own requirements. The coding agent runs in the engineer’s own client.</p></section><section><h2>A one-cent discrepancy</h2><p>For a workshop demo, I used a small invoice application. The written rule called for rounding half up. The implementation rounded down. When the agent corrected the calculation, another test failed because its expected invoice had copied the original error.</p><figure class="example"><figcaption>Invoice test in the workshop demo</figcaption>
@@ -89,7 +90,7 @@
           <span aria-live="polite" id="feedback"></span>
         </div>
       </div>
-      <div class="foot-links"><a class="link" href="https://www.linkedin.com/in/rndisaac/">LinkedIn <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd">GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://www.youtube.com/@isaacyoutube">YouTube <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn secondary" href="../Isaac-A-Resume.pdf" download aria-label="Download résumé as PDF"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg> Résumé</a></div>
+      <div class="foot-links"><a class="link" href="https://www.linkedin.com/in/rndisaac/">LinkedIn <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://github.com/isaac-rnd">GitHub <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="link" href="https://www.youtube.com/@isaacyoutube">YouTube <svg aria-hidden="true" class="icon ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M5 19 19 5M5 5h14v14"/></svg></a><a class="btn secondary" href="../Isaac-A-Resume.pdf?v=2" download aria-label="Download résumé as PDF"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg> Résumé</a></div>
     </div>
     <div class="base"><span>© Isaac A</span><span>Bengaluru, India</span><a class="to-top" href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div>
   </div>

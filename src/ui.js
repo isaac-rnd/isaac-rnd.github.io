@@ -53,6 +53,7 @@ if (filters) {
   const buttons = all('[data-filter]');
   function filter(area) {
     let count = 0;
+    one('.project-grid').classList.toggle('filtered', area !== 'all');
     for (const card of projects) {
       card.hidden = area !== 'all' && !card.dataset.areas.split(' ').includes(area);
       if (!card.hidden) count++;
@@ -76,11 +77,28 @@ const gallery = one('#gallery');
 if (gallery) {
   const scenes = all('.scene');
   const steps = all('button[data-slide]');
+  const rotation = one('#rotation');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const delay = 5000;
+  let paused = motion.matches;
+  let visible = true;
+  let timer;
   let current = 0;
+
+  function schedule() {
+    clearTimeout(timer);
+    const playing = !paused && visible && !document.hidden;
+    rotation.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+    rotation.title = rotation.getAttribute('aria-label');
+    rotation.classList.toggle('paused', paused);
+    one('.scene-name').setAttribute('aria-live', playing ? 'off' : 'polite');
+    if (playing) timer = setTimeout(() => show(current + 1), delay);
+  }
+
   function show(n) {
     current = (n + scenes.length) % scenes.length;
     scenes.forEach((scene, i) => {
-      scene.hidden = i !== current;
+      scene.setAttribute('aria-hidden', String(i !== current));
       steps[i].setAttribute('aria-pressed', String(i === current));
     });
     one('#scene-title').textContent = scenes[current].dataset.label;
@@ -90,6 +108,34 @@ if (gallery) {
       drawScene(canvas, current);
       canvas.dataset.ready = 'true';
     }
+    schedule();
+  }
+  // Without JavaScript the static first scene stays visible.
+  scenes.forEach((scene,i) => {
+    scene.setAttribute('aria-hidden', String(i !== 0));
+    scene.hidden = false;
+  });
+  rotation.addEventListener('click', () => {
+    paused = !paused;
+    schedule();
+  });
+  // Hold the chosen illustration for keyboard users until they restart it.
+  gallery.addEventListener('focusin', e => {
+    if (e.target.matches(':focus-visible') && !gallery.contains(e.relatedTarget)) {
+      paused = true;
+      schedule();
+    }
+  });
+  document.addEventListener('visibilitychange', schedule);
+  motion.addEventListener('change', () => {
+    if (motion.matches) paused = true;
+    schedule();
+  });
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      schedule();
+    }).observe(gallery);
   }
   one('#back').addEventListener('click', () => show(current - 1));
   one('#next').addEventListener('click', () => show(current + 1));
@@ -101,6 +147,21 @@ if (gallery) {
     }
   });
   one('#controls').hidden = false;
+  schedule();
+}
+
+const reveal = one('#reveal');
+if (reveal) {
+  const frame = reveal.closest('.wipe');
+  const update = () => {
+    frame.style.setProperty('--split', reveal.value + '%');
+    reveal.setAttribute('aria-valuetext', reveal.value + '% model output visible');
+  };
+  reveal.addEventListener('input', update);
+  update();
+  frame.classList.add('interactive');
+  reveal.hidden = false;
+  one('#demo-guide').hidden = false;
 }
 
 // Two deterministic point-cloud illustrations, drawn on demand. No vehicle data.

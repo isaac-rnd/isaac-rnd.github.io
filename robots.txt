@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://isaac-rnd.github.io/sitemap.xml
+Sitemap: https://rndisaac.com/sitemap.xml
